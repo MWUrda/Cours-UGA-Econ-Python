@@ -1,6 +1,6 @@
-# Cours-UGA-Econ-Python-L3
+# Cours-UGA-Econ-Python
  
-Matériel pour le cours d'introduction à Python en écononomie en L3 de la Faculté d'Économie à l'UGA(groupe 1, s5, 2026-2027).
+Matériel pour le cours d'introduction à Python en écononomie de la Faculté d'Économie à l'UGA.
 
 ## Installation
 
